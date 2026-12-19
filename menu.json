@@ -1,0 +1,59 @@
+{
+  "menu": {
+    "button": [
+      {
+        "name": "视觉文化",
+        "sub_button": [
+          {
+            "type": "view",
+            "name": "抓取（墙壁人头像）",
+            "url": "https://你的域名/visual-culture/index.html",
+            "note": "《视觉文化》code 页面，含3图+5链接+版权卡"
+          },
+          {
+            "type": "view",
+            "name": "公众号贴图",
+            "url": "https://mp.weixin.qq.com/s/GmztLuddkwaOpCakGVuNpw"
+          },
+          {
+            "type": "view",
+            "name": "视觉文化营销目录",
+            "url": "https://mp.weixin.qq.com/s/ptmk_BA2cDVivItYbWNh6A"
+          }
+        ]
+      },
+      {
+        "name": "诗书文脉",
+        "sub_button": [
+          {
+            "type": "view",
+            "name": "诗书传家·种瓜老人",
+            "url": "https://mp.weixin.qq.com/s/083DN3LXpmVwkCEWU6dPmg"
+          },
+          {
+            "type": "view",
+            "name": "待确认源（银山书札关联）",
+            "url": "https://mp.weixin.qq.com/s/cwXBzYR_KAmHHPKBKzwTnw"
+          }
+        ]
+      },
+      {
+        "name": "关于",
+        "sub_button": [
+          {
+            "type": "view",
+            "name": "金良的银山书札",
+            "url": "https://mp.weixin.qq.com/s/GmztLuddkwaOpCakGVuNpw",
+            "note": "含泥塑/腊八文案，作者 fzfmsl 唐金良"
+          },
+          {
+            "type": "text",
+            "name": "版权信息",
+            "text": "作品登记：国作登字-2018-A-A01084112\n川航飞机奇迹备降故事梗概\n作者/著作权人：唐金良\n国家版权局 2018-12-07"
+          }
+        ]
+      }
+    ]
+  },
+  "note": "将 URL 中 '你的域名' 替换为实际托管地址；menu.json 可通过公众号后台自定义菜单导入或调用微信 API 配置"
+}
