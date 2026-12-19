@@ -7,7 +7,7 @@
           {
             "type": "view",
             "name": "抓取（墙壁人头像）",
-            "url": "https://你的域名/visual-culture/index.html",
+            "url": "https://fzfmsl01tjl.github.io/jl_yssz/visual-culture/",
             "note": "《视觉文化》code 页面，含3图+5链接+版权卡"
           },
           {
@@ -55,5 +55,5 @@
       }
     ]
   },
-  "note": "将 URL 中 '你的域名' 替换为实际托管地址；menu.json 可通过公众号后台自定义菜单导入或调用微信 API 配置"
+  "note": "页面已部署到 GitHub Pages；menu.json 可通过公众号后台自定义菜单导入或调用微信 API 配置"
 }
